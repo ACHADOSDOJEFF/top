@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achados do Jeff - Melhores Ofertas da Internet</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #22c55e;
+            --gold: #eab308;
+            --gradient-whatsapp: linear-gradient(135deg, #22c55e, #16a34a);
+            --gradient-hero: linear-gradient(180deg, #fef2f2 0%, #fefce8 40%, #f0fdf4 100%);
+            --shadow-cta: 0 10px 30px -10px rgba(34, 197, 94, 0.5);
+        }
+        body { font-family: 'Inter', sans-serif; background-color: #fdf2f4; color: #1a1a1a; margin: 0; overflow-x: hidden; }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+        .text-gold { color: #eab308; }
+        .text-primary { color: #22c55e; }
+        .btn-whatsapp {
+            display: inline-flex; align-items: center; justify-content: center; gap: 0.75rem;
+            padding: 1.25rem 2rem; border-radius: 1rem; font-family: 'Montserrat', sans-serif;
+            font-weight: 900; font-size: 1.125rem; color: white; text-decoration: none;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            background: var(--gradient-whatsapp); box-shadow: var(--shadow-cta);
+            width: 100%; max-width: 400px;
+        }
+        .btn-whatsapp:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 15px 40px -10px rgba(34, 197, 94, 0.6); }
+        .card-glass { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(0, 0, 0, 0.05); border-radius: 1rem; padding: 1.25rem; }
+        .urgency-banner { padding: 1rem 1.5rem; border-radius: 1rem; font-family: 'Montserrat', sans-serif; font-weight: 700; text-align: center; background: linear-gradient(135deg, #ef4444, #f59e0b); color: white; }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-15px); } }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-float { animation: float 4s ease-in-out infinite; }
+        .animate-fade-in { opacity: 0; animation: fadeIn 0.8s ease-out forwards; }
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-500 { animation-delay: 0.5s; }
+    </style>
+</head>
+<body class="min-h-screen">
+    <main>
+        <!-- Hero Section -->
+        <section class="relative pt-8 pb-16 px-4" style="background: var(--gradient-hero)">
+            <div class="max-w-lg mx-auto flex flex-col items-center text-center gap-6">
+                <img src="https://i.postimg.cc/MH6LkGr3/Whats-App-Image-2026-04-23-at-11-02-36.jpg" class="w-28 h-28 rounded-full border-4 border-white shadow-xl object-cover animate-fade-in">
+                <div class="animate-fade-in delay-100">
+                    <h2 class="font-black text-2xl tracking-tight uppercase"><span class="text-gold">ACHADOS</span> <span class="text-primary">DO JEFF</span></h2>
+                </div>
+                <h1 class="font-black text-3xl sm:text-4xl leading-tight text-gray-900 animate-fade-in delay-200">🔥 Os Melhores Achadinhos da Internet Direto no seu Celular!</h1>
+                <p class="text-gray-600 text-lg animate-fade-in delay-300">Pare de perder tempo procurando! Receba ofertas de até <span class="text-red-500 font-bold">70% OFF</span> da Shopee e Mercado Livre.</p>
+                <div class="animate-float animate-fade-in delay-500 py-4">
+                    <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&q=80&w=800" class="max-w-[280px] rounded-2xl shadow-2xl border-4 border-white">
+                </div>
+                <a href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/jefe19" target="_blank" class="btn-whatsapp animate-fade-in delay-500">ENTRAR NO GRUPO VIP AGORA</a>
+                <div class="flex items-center gap-2 text-sm text-gray-500 font-medium animate-fade-in delay-500">
+                    <span class="h-2 w-2 rounded-full bg-green-500 animate-pulse"></span> Mais de 2.300 economizadores ativos
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefícios -->
+        <section class="py-16 px-4 bg-gray-50">
+            <div class="max-w-lg mx-auto">
+                <div class="text-center mb-10"><h2 class="font-bold text-2xl mb-3">Por que entrar no grupo?</h2></div>
+                <div class="grid gap-4">
+                    <div class="card-glass flex items-start gap-4"><div><h3 class="font-bold text-lg mb-1">Preços Imbatíveis</h3><p class="text-gray-500 text-sm">Produtos com valores muito abaixo do mercado tradicional.</p></div></div>
+                    <div class="card-glass flex items-start gap-4"><div><h3 class="font-bold text-lg mb-1">Links Diretos</h3><p class="text-gray-500 text-sm">Sem enrolação: clique no link e vá direto para a loja oficial.</p></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Urgência -->
+        <section class="py-12 px-4"><div class="max-w-lg mx-auto"><div class="urgency-banner">⚠️ ATENÇÃO: O grupo está quase lotado! Garanta sua vaga gratuita.</div></div></section>
+
+        <!-- Final CTA -->
+        <section class="py-20 px-4 bg-gray-50 text-center">
+            <h2 class="font-black text-2xl mb-6">Não pague mais caro por falta de informação! 👇</h2>
+            <a href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/jefe19" target="_blank" class="btn-whatsapp text-xl">QUERO ENTRAR NO GRUPO</a>
+            <p class="text-xs text-gray-400 mt-10">© 2024 ACHADOS DO JEFF · Todos os direitos reservados</p>
+        </section>
+    </main>
+</body>
+</html>
